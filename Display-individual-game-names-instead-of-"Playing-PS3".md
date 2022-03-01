@@ -1,4 +1,4 @@
-Below are the modifications to the script that _should_ allow your Discord profile to display the name of the game you are playing, This was haphazardly written, and I eventually plan to integrate it into the official release when I am motivated to do so.
+Below are the modifications to the script that _should_ allow your Discord profile to display the name of the game you are playing, This was haphazardly written and will likely break something, I eventually plan to debug and integrate it into the official release when I am motivated to do so.
 # class GatherDetails(object):
 add a new line, 
 ```python
@@ -24,6 +24,8 @@ add the following
                 setup.RPC.connect()
             self.prevGame = self.gameImage
 ```
+As shown, each game you want to display as your presence requires a new Discord developer application ID, where you would go and upload an image with **the same name as _self.gameImage_**.
+To add another game, you would write an elif statement, cheking for _self.gameImage_ to equal the validated name of the game.
 # while True:
 change
 ```python
