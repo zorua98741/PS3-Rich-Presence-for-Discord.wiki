@@ -1,4 +1,5 @@
-Below are the modifications to the script that _should_ allow your Discord profile to display the name of the game you are playing, This was haphazardly written and will likely break something, I eventually plan to debug and integrate it into the official release when I am motivated to do so.
+Below are the modifications to the script that _should_ allow your Discord profile to display the name of the game you are playing, This was haphazardly written and will likely break something, I eventually plan to debug and integrate it into the official release when I am motivated to do so.  
+This will only ever be supported in the .py version of the script unless i have a major breakthrough.
 # class GatherDetails(object):
 add a new line, 
 ```python
