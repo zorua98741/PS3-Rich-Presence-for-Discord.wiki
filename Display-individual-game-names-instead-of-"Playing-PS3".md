@@ -6,7 +6,7 @@ self.prevGame = ""
 ```
 
 # def validate(self):
-add the following
+add the following after the "print("validate():   ", self.gameImage)" line
 ```python
  # INDIVIDUAL GAME CODE HERE
         if self.prevGame != self.gameImage:
@@ -17,7 +17,7 @@ add the following
                 setup.RPC.connect()
 
             elif self.gameImage == "mmcm_":                       # validated name of game (EVERY IF STATEMENT AFTER THE FIRST MUST USE ELIF)
-                setup.RPC = Presence('948157006852812821')      # client_id/Application iD of new App
+                setup.RPC = Presence('948157006852812821')      # client_id/Application ID of new App
                 setup.RPC.connect()
             else:
                 setup.RPC = Presence('780389261870235650')      # original client_id
