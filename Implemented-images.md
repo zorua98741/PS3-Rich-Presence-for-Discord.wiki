@@ -22,8 +22,8 @@ image | name | validated name |
 ![DAI](https://cdn.discordapp.com/app-assets/780389261870235650/805619836633612288.png) | Dragon Age Inquisition | dragon_age_inquisition_ |
 ![FC3](https://cdn.discordapp.com/app-assets/780389261870235650/805631524069572619.png) | Far Cry 3 | far_cry_3_ |
 ![FFXIII](https://cdn.discordapp.com/app-assets/780389261870235650/810357869417201679.png) | Final Fantasy XIII | final_fantasy_xiii__ |
-![FFXIII2](https://cdn.discordapp.com/app-assets/780389261870235650/808244624303980574.png) | Final Fantasy XIII-2 | final_fantasy_xiii-2_ |
-![FFXX-2](https://cdn.discordapp.com/app-assets/780389261870235650/809233149287858176.png) | Final Fantasy XX-2 HD remaster | final_fantasy_xx-2_hd_remaster_ |
+![FFXIII2](https://cdn.discordapp.com/app-assets/780389261870235650/948796787760717864.png) | Final Fantasy XIII-2 | final_fantasy_xiii2_ |
+![FFXX-2](https://cdn.discordapp.com/app-assets/780389261870235650/948796798342934549.png) | Final Fantasy XX-2 HD remaster | final_fantasy_xx2_hd_remaster_ |
 ![GOWcollection](https://cdn.discordapp.com/app-assets/780389261870235650/808545777219665942.png) | God of War collection | god_of_war_collection_ |
 ![GOWcollection2](https://cdn.discordapp.com/app-assets/780389261870235650/808241113735233546.png) | God of War collection volume II | god_of_war_collection_volume_ii_ |
 ![GOW3](https://cdn.discordapp.com/app-assets/780389261870235650/808239694814117918.png) | God of War III | god_or_war_iii_ |
@@ -32,7 +32,7 @@ image | name | validated name |
 ![infamous1](https://cdn.discordapp.com/app-assets/780389261870235650/806789600122634251.png) | Infamous | infamous_ | 
 ![infamous2](https://cdn.discordapp.com/app-assets/780389261870235650/806788653871005716.png) | Infamous 2 | infamous_2_ | 
 ![jakdaxter](https://cdn.discordapp.com/app-assets/780389261870235650/806350951774421084.png) | Jak and Daxter collection | jak_and_daxter_collection_ |
-![Jojo](https://cdn.discordapp.com/app-assets/780389261870235650/891952659517558804.png) | JoJos bizarre adventure all-star battle | jojos_bizarre_adventure_all-star |
+![Jojo](https://cdn.discordapp.com/app-assets/780389261870235650/948796810489651261.png) | JoJos bizarre adventure all-star battle | jojos_bizarre_adventure_allstar_ |
 ![KH15](https://cdn.discordapp.com/app-assets/780389261870235650/816572987662270494.png) | Kingdom Hearts HD 1.5 remix | kingdom_hearts_hd_15_remix_ |
 ![KH25](https://cdn.discordapp.com/app-assets/780389261870235650/816622915009249280.png) | Kingdom Hearts HD 2.5 remix | kingdom_hearts_hd_25_remix_ |
 ![MGS4](https://cdn.discordapp.com/app-assets/780389261870235650/846676900729585704.png) | Metal Gear Solid 4 guns of the patriots | metal_gear_solid_4_guns_of_the_p |
